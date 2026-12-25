@@ -1,1 +1,2 @@
 com.bitwarden.desktop
+org.vinegarhq.Sober
